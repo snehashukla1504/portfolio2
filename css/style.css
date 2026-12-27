@@ -65,7 +65,6 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .doodle-bow { top: 56%; right: 8%; color: #d8689b; font-size: 54px; transform: rotate(-15deg); text-shadow: 1px 2px #fff2f7; }
 .doodle-caption { bottom: 15%; left: 6%; color: #744868; font-family: var(--pixel); font-size: 9px; line-height: 1.9; transform: rotate(-5deg); opacity: .83; }
 .doodle-caption span { color: #eb6e9e; font-size: 17px; }
-
 .icon-definitions { position: absolute; width: 0; height: 0; overflow: hidden; }
 .desktop-icons {
   position: absolute; top: 22px; left: 18px; z-index: 1;
@@ -148,9 +147,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .sticker-tape { position: absolute; top: -11px; left: 63px; width: 70px; height: 23px; background: #fff1acb8; transform: rotate(-7deg); box-shadow: 0 1px 3px #78546c24; }
 .profile-orbit { position: absolute; width: 151px; height: 151px; border: 1px dashed #d578a5; border-radius: 50%; }
 .orbit-one { transform: rotate(28deg) scaleY(.55); }.orbit-two { transform: rotate(-28deg) scaleY(.55); }
-.profile-avatar { z-index: 1; display: grid; place-items: center; width: 103px; height: 103px; border: 5px solid #fff6e5; border-radius: 50%; background: #f9b6d1; box-shadow: 0 3px #c67e9e; }
-.profile-avatar img { width: 76px; height: 76px; }
-.photo-placeholder { position: absolute; top: 163px; color: #9b657f; font-family: var(--pixel); font-size: 7px; line-height: 1.7; text-align: center; }
+.profile-avatar { z-index: 1; display: grid; place-items: center; width: 172px; height: 174px; }
+.profile-avatar img { display: block; width: 100%; max-width: 100%; height: 100%; min-width: 0; min-height: 0; object-fit: contain; -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 92%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0%, #000 92%, transparent 100%); filter: drop-shadow(0 3px 4px #512d4933); }
 .sticker-star { position: absolute; top: 30px; right: 20px; color: #fff; font-size: 22px; text-shadow: 1px 2px #d076a1; }
 .sticker-caption { position: absolute; bottom: 11px; right: 15px; display: flex; align-items: center; gap: 4px; color: #724c6a; font-family: var(--display); font-size: 10px; font-weight: 700; }
 .sticker-caption svg { width: 16px; height: 16px; }
@@ -309,8 +307,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   .welcome-copy h1 { font-size: clamp(39px,12vw,54px); }.welcome-intro { max-width: 100%; font-size: 13px; }.eyebrow { font-size: 7px; }
   .badge-row { gap: 6px; margin-top: 12px; }.tech-badge { padding: 4px 7px; font-size: 9px; }.welcome-actions { margin-top: 14px; }.welcome-note { margin-top: 10px; }
   .profile-sticker { width: 147px; height: 140px; min-height: 140px; margin: 4px auto 7px; transform: rotate(3deg); }
-  .profile-avatar { width: 70px; height: 70px; }.profile-avatar img { width: 54px; height: 54px; }.profile-orbit { width: 115px; height: 115px; }
-  .photo-placeholder { top: 99px; font-size: 6px; }.sticker-tape { left: 42px; width: 62px; }.sticker-star { top: 16px; right: 12px; }.sticker-caption { bottom: 7px; right: 8px; font-size: 8px; }
+  .profile-avatar { width: 128px; height: 110px; }.profile-orbit { width: 115px; height: 115px; }
+  .sticker-tape { left: 42px; width: 62px; }.sticker-star { top: 16px; right: 12px; }.sticker-caption { bottom: 7px; right: 8px; font-size: 8px; }
   .explorer-toolbar { margin: -18px -16px 15px; padding: 8px 10px; }.computer-heading { gap: 10px; }.computer-heading h2, .projects-heading h2, .toolbox-content h2, .contact-intro h2, .beyond-copy h2 { font-size: 22px; }
   .drive-list button { gap: 8px; padding: 7px 4px; }.drive-list small { font-size: 9px; }
   .about-content { padding: 22px 17px; }.about-top { grid-template-columns: 78px 1fr; gap: 14px; }.about-avatar { width: 74px; height: 74px; }.about-avatar img { width: 55px; height: 55px; }.about-top h2 { font-size: 21px; }.about-top p { font-size: 11px; }
