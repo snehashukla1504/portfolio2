@@ -17,7 +17,19 @@
   --body: "DM Sans", sans-serif;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+input, textarea, [contenteditable]:not([contenteditable="false"]) {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
 html, body { width: 100%; min-height: 100%; margin: 0; }
 body { overflow: hidden; color: var(--ink); font-family: var(--body); background: #ecc1d9; }
 button, input, textarea { font: inherit; }
@@ -276,6 +288,10 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   .doodle-caption { display: none; }
 }
 
+@media (max-height: 660px) and (min-width: 641px) {
+  .desktop-icons { grid-template-columns: repeat(2,78px); gap: 2px; }
+}
+
 @media (max-width: 640px) {
   body { overflow: hidden; }.desktop { min-height: 0; height: 100svh; background: linear-gradient(145deg,#f5b3ce,#dbc2ee 52%,#a9dce9); }
   .wallpaper-grid { background-size: 22px 22px; }
@@ -300,12 +316,13 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   .about-content { padding: 22px 17px; }.about-top { grid-template-columns: 78px 1fr; gap: 14px; }.about-avatar { width: 74px; height: 74px; }.about-avatar img { width: 55px; height: 55px; }.about-top h2 { font-size: 21px; }.about-top p { font-size: 11px; }
   .about-facts { grid-template-columns: 1fr; gap: 7px; margin-top: 25px; }.about-facts article { min-height: 58px; padding: 8px; }
   .projects-content { padding: 18px 14px; }.project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5px; }.project-file { min-height: 105px; }.project-count { font-size: 6px; }.project-hint { margin-bottom: 9px; }
+  .projects-content .explorer-toolbar { margin-right: -14px; margin-left: -14px; }
   .toolbox-content { padding: 22px 16px 17px; }.toolbox-grid { grid-template-columns: repeat(3,1fr); gap: 7px; }.tool-tile { gap: 5px; padding: 7px 2px; }.tool-icon { width: 39px; height: 39px; }.tool-tile b { font-size: 8px; }
   .resume-content { padding: 0 10px 14px; }.resume-toolbar { margin: 0 -10px 14px; padding: 8px; }.resume-paper { min-height: 340px; padding: 25px 21px; }.resume-stamp { right: 16px; }
   .contact-content { padding: 21px 15px 16px; }.contact-links { grid-template-columns: 1fr; gap: 6px; }.contact-link { padding: 6px; }.contact-form { margin-top: 12px; padding: 10px; gap: 8px; }.contact-submit-row { align-items: flex-start; flex-direction: column; }.contact-submit-row .gloss-button { align-self: flex-end; }
   .beyond-content { grid-template-columns: 1fr; gap: 18px; align-content: start; padding: 19px 16px; }.beyond-art { min-height: 185px; }.beyond-copy p { margin: 8px 0; font-size: 11px; }
-  .taskbar { display: none; }.mobile-dock { position: absolute; z-index: 999; right: 8px; bottom: max(8px,env(safe-area-inset-bottom)); left: 8px; display: grid; grid-template-columns: repeat(4,1fr); padding: 5px; border: 1px solid #ffffffc2; border-radius: 13px; background: linear-gradient(145deg,#efb1d2eF,#bf9dd8ed); box-shadow: 0 5px 16px #56385a30; backdrop-filter: blur(8px); }
-  .mobile-dock button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 3px 2px; border: 0; border-radius: 8px; background: transparent; color: #533650; font-size: 9px; font-weight: 700; cursor: pointer; }.mobile-dock button:hover { background: #fff7; }.mobile-dock svg { width: 29px; height: 29px; }
+  .taskbar { display: none; }    .mobile-dock { position: absolute; z-index: 999; right: 8px; bottom: max(8px,env(safe-area-inset-bottom)); left: 8px; display: grid; grid-template-columns: repeat(6,1fr); padding: 5px; border: 1px solid #ffffffc2; border-radius: 13px; background: linear-gradient(145deg,#efb1d2eF,#bf9dd8ed); box-shadow: 0 5px 16px #56385a30; backdrop-filter: blur(8px); }
+  .mobile-dock button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 3px 2px; border: 0; border-radius: 8px; background: transparent; color: #533650; font-size: 9px; font-weight: 700; cursor: pointer; }.mobile-dock button:hover { background: #fff7; }.mobile-dock svg, .mobile-more-icon { width: 29px; height: 29px; }.mobile-more-icon { display: grid; place-items: center; color: #d2679b; font-size: 25px; }
   .start-menu { position: fixed; z-index: 1000; right: 10px; bottom: 76px; left: 10px; width: auto; }.start-menu-body { min-height: 0; }.start-shortcuts { grid-template-columns: 1fr 1fr; }.start-shortcuts button { font-size: 9px; }.start-side { padding: 12px 10px; }
   .doodle-caption { display: none; }
 }

@@ -15,7 +15,7 @@ Open `index.html` in a modern browser, or serve the project folder with any stat
 - Open a project folder in the Projects window to see its detail panel.
 - The contact form is a local-only draft interaction. It does not send or store messages.
 
-On narrow screens, app windows become full-screen panels, desktop shortcuts use a compact grid, and a bottom dock replaces the desktop taskbar.
+On narrow screens, app windows become full-screen panels, desktop shortcuts use a compact grid, and a bottom dock replaces the desktop taskbar. The dock's **More** button opens the Start menu for Computer, Resume, and the other shortcuts while a panel is open.
 
 ## Personalize
 

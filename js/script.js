@@ -217,12 +217,14 @@
   function closeStartMenu() {
     startMenu.hidden = true;
     startButton.setAttribute("aria-expanded", "false");
+    document.querySelector("#mobile-start-button").setAttribute("aria-expanded", "false");
   }
 
   function toggleStartMenu() {
     const shouldOpen = startMenu.hidden;
     startMenu.hidden = !shouldOpen;
     startButton.setAttribute("aria-expanded", String(shouldOpen));
+    document.querySelector("#mobile-start-button").setAttribute("aria-expanded", String(shouldOpen));
     if (shouldOpen) {
       previouslyFocused = document.activeElement;
       startMenu.querySelector("button")?.focus();
@@ -344,6 +346,7 @@
   });
 
   startButton.addEventListener("click", toggleStartMenu);
+  document.querySelector("#mobile-start-button").addEventListener("click", toggleStartMenu);
   document.querySelector("#show-desktop").addEventListener("click", () => {
     openWindows.forEach((record, id) => {
       const windowElement = document.getElementById(id);
