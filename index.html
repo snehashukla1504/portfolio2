@@ -40,6 +40,9 @@
       <circle cx="27" cy="23" r="1.5" fill="#482b50"/><circle cx="37" cy="23" r="1.5" fill="#482b50"/>
       <path d="M28 29q4 4 8 0" fill="none" stroke="#d66b85" stroke-width="2" stroke-linecap="round"/>
     </symbol>
+    <symbol id="icon-about-sparkle" viewBox="0 0 64 64">
+      <text x="32" y="53" text-anchor="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif" font-size="54">✨</text>
+    </symbol>
     <symbol id="icon-toolbox" viewBox="0 0 64 64">
       <path fill="#482b50" d="M23 10h18a5 5 0 0 1 5 5v5h7a5 5 0 0 1 5 5v25a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5V25a5 5 0 0 1 5-5h7v-5a5 5 0 0 1 5-5Zm0 10h18v-5H23Z"/>
       <path fill="#b9f0da" d="M11 25h42v25H11z"/><path fill="#71cdaa" d="M6 31h52v8H6z"/>
@@ -77,7 +80,7 @@
         <span class="desktop-icon-art"><svg><use href="#icon-computer"></use></svg></span><span>My Computer</span>
       </button>
       <button class="desktop-icon" data-open="about-window" aria-label="Open About Me">
-        <span class="desktop-icon-art"><svg><use href="#icon-about"></use></svg></span><span>About Me</span>
+        <span class="desktop-icon-art"><svg><use href="#icon-about-sparkle"></use></svg></span><span>About Me</span>
       </button>
       <button class="desktop-icon" data-open="projects-window" aria-label="Open My Projects">
         <span class="desktop-icon-art"><svg><use href="#icon-folder"></use></svg></span><span>My Projects</span>
@@ -140,7 +143,7 @@
         <div class="explorer-toolbar"><span>←</span><span>→</span><span>↑</span><div>Address&nbsp; ▸&nbsp; My Computer</div></div>
         <div class="computer-heading"><span class="drive-icon">C:</span><div><h2 id="computer-title">Welcome to my desktop</h2><p>A tiny map to the things I make and love.</p></div></div>
         <div class="drive-list">
-          <button data-open="about-window"><svg><use href="#icon-about"></use></svg><span><b>About_Sneha</b><small>Meet the person behind the pixels</small></span><i>folder</i></button>
+          <button data-open="about-window"><svg><use href="#icon-about-sparkle"></use></svg><span><b>About_Sneha</b><small>Meet the person behind the pixels</small></span><i>folder</i></button>
           <button data-open="projects-window"><svg><use href="#icon-folder"></use></svg><span><b>Projects</b><small>Things made with curiosity</small></span><i>folder</i></button>
           <button data-open="toolbox-window"><svg><use href="#icon-toolbox"></use></svg><span><b>Toolbox</b><small>Languages & creative tools</small></span><i>folder</i></button>
           <button data-open="contact-window"><svg><use href="#icon-mail"></use></svg><span><b>Get_in_touch</b><small>Say hello from your corner</small></span><i>folder</i></button>
@@ -152,12 +155,11 @@
 
     <section class="window" id="about-window" data-window-title="About Me" aria-labelledby="about-title" hidden>
       <header class="window-titlebar title-pink">
-        <div class="window-app"><svg><use href="#icon-about"></use></svg><span>About_Sneha.txt</span></div>
+        <div class="window-app"><svg><use href="#icon-about-sparkle"></use></svg><span>About_Sneha.txt</span></div>
         <div class="window-controls"><button class="window-control minimize-control" aria-label="Minimize About Me">_</button><button class="window-control maximize-control" aria-label="Maximize About Me">□</button><button class="window-control close-control" aria-label="Close About Me">×</button></div>
       </header>
       <div class="window-content about-content">
         <div class="about-top">
-          <div class="about-avatar"><img src="assets/images/avatar-sneha.svg" alt="Illustrated portrait of Sneha"></div>
           <div><span class="eyebrow">A LITTLE INTRODUCTION</span><h2 id="about-title">Hi, I'm Sneha <span>✿</span></h2><p>A curious developer who enjoys turning ideas into useful, thoughtful things. I'm learning by building, exploring both data and the web along the way.</p></div>
         </div>
         <div class="about-facts">
@@ -282,7 +284,7 @@
       <div class="start-menu-body">
         <div class="start-shortcuts">
           <button data-open="computer-window"><svg><use href="#icon-computer"></use></svg> My Computer</button>
-          <button data-open="about-window"><svg><use href="#icon-about"></use></svg> About Me</button>
+          <button data-open="about-window"><svg><use href="#icon-about-sparkle"></use></svg> About Me</button>
           <button data-open="projects-window"><svg><use href="#icon-folder"></use></svg> My Projects</button>
           <button data-open="toolbox-window"><svg><use href="#icon-toolbox"></use></svg> My Toolbox</button>
           <button data-open="contact-window"><svg><use href="#icon-mail"></use></svg> Contact</button>
@@ -301,7 +303,7 @@
       <div class="taskbar-tray"><span class="tray-status" title="System connected">◉</span><span class="tray-spark" title="All systems curious">✧</span><span class="taskbar-clock" id="taskbar-clock"></span><button class="tray-show-desktop" id="show-desktop" aria-label="Show desktop" title="Show desktop"></button></div>
     </footer>
     <nav class="mobile-dock" aria-label="Quick navigation">
-      <button data-open="about-window"><svg><use href="#icon-about"></use></svg><span>About</span></button>
+      <button data-open="about-window"><svg><use href="#icon-about-sparkle"></use></svg><span>About</span></button>
       <button data-open="projects-window"><svg><use href="#icon-folder"></use></svg><span>Projects</span></button>
       <button data-open="toolbox-window"><svg><use href="#icon-toolbox"></use></svg><span>Tools</span></button>
       <button data-open="contact-window"><svg><use href="#icon-mail"></use></svg><span>Contact</span></button>

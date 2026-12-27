@@ -81,7 +81,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .desktop-icon:active, .desktop-icon.selected { background: #fff5ff6b; border-color: #fff; }
 .desktop-icon-art { width: 48px; height: 48px; filter: drop-shadow(0 4px 4px #532b5440); transition: transform .16s ease; }
 .desktop-icon:hover .desktop-icon-art { transform: scale(1.09) rotate(-3deg); }
-.desktop-icon svg, .window-app svg, .drive-list svg, .profile-avatar svg, .about-avatar svg, .start-user svg, .start-shortcuts svg, .resume-placeholder-mark svg { width: 100%; height: 100%; }
+.desktop-icon svg, .window-app svg, .drive-list svg, .profile-avatar svg, .start-user svg, .start-shortcuts svg, .resume-placeholder-mark svg { width: 100%; height: 100%; }
 
 .window {
   position: absolute; z-index: 2; display: flex; flex-direction: column;
@@ -169,10 +169,6 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .drive-list i { color: #ac95a7; font-size: 10px; font-style: normal; }
 
 .about-content { padding: 26px 27px; background: linear-gradient(145deg,#fffaf3,#fff5f8); }
-.about-top { display: grid; grid-template-columns: 108px 1fr; gap: 20px; align-items: center; }
-.about-avatar { position: relative; display: grid; place-items: center; width: 102px; height: 102px; border: 4px solid white; border-radius: 50%; background: #f5bfd5; box-shadow: 0 2px 0 #d88fae, 0 5px 15px #85546d24; }
-.about-avatar img { width: 76px; height: 76px; }
-.about-avatar span { position: absolute; bottom: -17px; color: #a67e94; font-family: var(--pixel); font-size: 6px; white-space: nowrap; }
 .about-top h2 { margin: 5px 0 5px; font-family: var(--display); font-size: 26px; letter-spacing: -1px; }
 .about-top h2 span { color: #e273a4; }.about-top p { max-width: 460px; margin: 0; color: #755f75; font-size: 12px; line-height: 1.55; }
 .about-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 26px; }
@@ -311,7 +307,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   .sticker-tape { left: 42px; width: 62px; }.sticker-star { top: 16px; right: 12px; }.sticker-caption { bottom: 7px; right: 8px; font-size: 8px; }
   .explorer-toolbar { margin: -18px -16px 15px; padding: 8px 10px; }.computer-heading { gap: 10px; }.computer-heading h2, .projects-heading h2, .toolbox-content h2, .contact-intro h2, .beyond-copy h2 { font-size: 22px; }
   .drive-list button { gap: 8px; padding: 7px 4px; }.drive-list small { font-size: 9px; }
-  .about-content { padding: 22px 17px; }.about-top { grid-template-columns: 78px 1fr; gap: 14px; }.about-avatar { width: 74px; height: 74px; }.about-avatar img { width: 55px; height: 55px; }.about-top h2 { font-size: 21px; }.about-top p { font-size: 11px; }
+  .about-content { padding: 22px 17px; }.about-top h2 { font-size: 21px; }.about-top p { font-size: 11px; }
   .about-facts { grid-template-columns: 1fr; gap: 7px; margin-top: 25px; }.about-facts article { min-height: 58px; padding: 8px; }
   .projects-content { padding: 18px 14px; }.project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 5px; }.project-file { min-height: 105px; }.project-count { font-size: 6px; }.project-hint { margin-bottom: 9px; }
   .projects-content .explorer-toolbar { margin-right: -14px; margin-left: -14px; }
@@ -327,7 +323,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 
 @media (max-width: 380px) {
   .desktop-icons { padding: 0 5px; }.welcome-content { padding-right: 15px; padding-left: 15px; }.welcome-actions { gap: 7px; }.gloss-button { padding-right: 9px; padding-left: 9px; font-size: 10px; }.profile-sticker { width: 134px; }
-  .about-top { grid-template-columns: 1fr; justify-items: center; text-align: center; }.about-avatar { margin-bottom: 9px; }.about-facts { margin-top: 15px; }
+  .about-top { text-align: center; }.about-facts { margin-top: 15px; }
   .project-file b { font-size: 10px; }.project-file small { font-size: 8px; }
 }
 
