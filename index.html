@@ -33,13 +33,6 @@
       <path fill="#ffd974" d="M9 22h46v27H9z"/><path fill="#fff0ad" d="M9 22h46v7H9z"/>
       <path fill="#f4b34b" d="M8 30h48l-5 18H11z"/><path fill="#ffe8a1" d="M13 33h32v2H13zm0 6h24v2H13z"/>
     </symbol>
-    <symbol id="icon-about" viewBox="0 0 64 64">
-      <path fill="#482b50" d="M32 4a15 15 0 0 0-15 15v5a15 15 0 0 0 30 0v-5A15 15 0 0 0 32 4Z"/>
-      <path fill="#ffc4a9" d="M21 21v-4a11 11 0 0 1 22 0v9H21z"/><path fill="#482b50" d="M10 58c1-13 10-20 22-20s21 7 22 20z"/>
-      <path fill="#ff94b9" d="M16 48 8 55l3 5h11l3-9zm32 0 8 7-3 5H42l-3-9z"/>
-      <circle cx="27" cy="23" r="1.5" fill="#482b50"/><circle cx="37" cy="23" r="1.5" fill="#482b50"/>
-      <path d="M28 29q4 4 8 0" fill="none" stroke="#d66b85" stroke-width="2" stroke-linecap="round"/>
-    </symbol>
     <symbol id="icon-about-sparkle" viewBox="0 0 64 64">
       <text x="32" y="53" text-anchor="middle" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif" font-size="54">✨</text>
     </symbol>
@@ -280,7 +273,16 @@
     <div class="project-windows" id="project-windows" aria-live="polite"></div>
 
     <div class="start-menu" id="start-menu" hidden>
-      <div class="start-user"><span class="start-avatar"><svg><use href="#icon-about"></use></svg></span><div><b>Sneha</b><small>desktop explorer</small></div></div>
+      <div class="start-user">
+        <div class="profile-sticker" aria-label="Photo cutout of Sneha">
+          <div class="sticker-tape"></div>
+          <div class="profile-orbit orbit-one"></div><div class="profile-orbit orbit-two"></div>
+          <div class="profile-avatar"><img src="assets/images/sneha-cutout.png" alt="Photo cutout of Sneha smiling, with long dark hair and a black top"></div>
+          <span class="sticker-star">✦</span>
+          <span class="sticker-caption">hi, internet! <svg><use href="#icon-heart"></use></svg></span>
+        </div>
+        <div class="start-user-details"><b>Sneha</b><small>desktop explorer</small></div>
+      </div>
       <div class="start-menu-body">
         <div class="start-shortcuts">
           <button data-open="computer-window"><svg><use href="#icon-computer"></use></svg> My Computer</button>

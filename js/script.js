@@ -333,13 +333,6 @@
     });
   });
 
-  document.querySelectorAll(".desktop-icon").forEach(icon => {
-    icon.addEventListener("click", () => {
-      document.querySelectorAll(".desktop-icon").forEach(item => item.classList.remove("selected"));
-      icon.classList.add("selected");
-    });
-  });
-
   document.querySelector(".project-grid").addEventListener("click", event => {
     const projectButton = event.target.closest("[data-project]");
     if (projectButton) createProjectWindow(projectButton.dataset.project);

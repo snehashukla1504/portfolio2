@@ -78,7 +78,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
   transition: transform .16s ease, background .16s ease, border-color .16s ease;
 }
 .desktop-icon:hover { background: #fff4f252; border-color: #ffffff91; transform: translateY(-2px); }
-.desktop-icon:active, .desktop-icon.selected { background: #fff5ff6b; border-color: #fff; }
+.desktop-icon:active { background: #fff5ff6b; border-color: #fff; }
 .desktop-icon-art { width: 48px; height: 48px; filter: drop-shadow(0 4px 4px #532b5440); transition: transform .16s ease; }
 .desktop-icon:hover .desktop-icon-art { transform: scale(1.09) rotate(-3deg); }
 .desktop-icon svg, .window-app svg, .drive-list svg, .profile-avatar svg, .start-user svg, .start-shortcuts svg, .resume-placeholder-mark svg { width: 100%; height: 100%; }
@@ -238,9 +238,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px
 .beyond-copy h2 { margin: 5px 0 9px; }.beyond-copy p { color: #796578; font-size: 12px; line-height: 1.7; }.beyond-signoff { display: inline-block; margin-top: 5px; color: #bf7298; font-family: var(--pixel); font-size: 7px; line-height: 1.8; }
 
 .start-menu { position: absolute; z-index: 1000; left: 7px; bottom: 49px; width: 325px; overflow: hidden; border: 1px solid #735078; border-radius: 9px 9px 6px 6px; background: #fffaf3; box-shadow: 0 8px 28px #40264249; animation: menu-open .16s ease-out; }
-.start-user { display: flex; align-items: center; gap: 10px; padding: 10px 13px; color: white; background: linear-gradient(110deg,#e58eb6,#b795d2); }
-.start-avatar { display: grid; place-items: center; width: 37px; height: 37px; border: 2px solid #fff8; border-radius: 7px; background: #f5bfd5; }.start-avatar svg { width: 30px; height: 30px; }
-.start-user div { display: grid; gap: 2px; }.start-user b { font-family: var(--display); font-size: 14px; }.start-user small { font-size: 9px; opacity: .85; }
+.start-user { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px 13px; color: white; background: linear-gradient(110deg,#e58eb6,#b795d2); }
+.start-user-details { display: grid; gap: 2px; text-align: center; }.start-user b { font-family: var(--display); font-size: 14px; }.start-user small { font-size: 9px; opacity: .85; }
 .start-menu-body { display: grid; grid-template-columns: 1.35fr .8fr; min-height: 229px; }
 .start-shortcuts { display: grid; align-content: start; padding: 8px; }.start-shortcuts button { display: flex; align-items: center; gap: 9px; padding: 6px 8px; border: 0; border-radius: 5px; background: transparent; text-align: left; font-size: 11px; cursor: pointer; }.start-shortcuts button:hover { background: #f8e4ef; }
 .start-shortcuts svg, .start-flower { width: 23px; height: 23px; flex: 0 0 23px; }.start-flower { display: grid; place-items: center; color: #d16b9d; font-size: 22px; }
